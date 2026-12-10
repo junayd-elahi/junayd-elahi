@@ -4,7 +4,7 @@ I'm a data analyst in London. I build data pipelines and machine learning projec
 
 I care about clean data, work other people can rerun, and being honest about what a model can and can't do. Some of my favourite results are the ones that didn't go to plan, like a model that stopped beating the baseline once I fixed a data leak.
 
-- **Now:** Data Analyst at Coldwell Banker, where I own the team's data workflows and automation
+- **Now:** Data Analyst at Coldwell Banker, where I own the team's data workflows and automation and led our early-access migration to Gnomen's new Voza platform (~4,000 records)
 - **Studied:** BSc Computer Science (AI), University of Greenwich, 2:1
 - **Looking for:** Data Engineering, Data Science and ML roles in London. Healthcare is a bonus.
 
