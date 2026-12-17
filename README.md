@@ -1,12 +1,12 @@
 # Junayd Elahi
 
-## Data engineering, data science and AI in healthcare
+## Healthcare Data Science
 
-I'm based in London, UK. I graduated from the University of Greenwich in 2026 with a 2:1 in Computer Science (Artificial Intelligence). I build data pipelines in Python and SQL and test machine learning models on healthcare datasets.
+I'm based in London, UK. I graduated from the University of Greenwich in 2026 with a 2:1 in Computer Science (Artificial Intelligence).
 
-I used NHS open data to find GP practices with consistently high antibiotic prescribing rates. In a separate project, I tracked down a SQL join that added 7,328 rows to a table of synthetic medication records. My dissertation looked at whether typing patterns could distinguish people with Parkinson's from controls.
+I use Python and SQL to investigate questions in healthcare. For my NHS prescribing project I built a pipeline to join two years of monthly data, compared prescribing rates per 1,000 patients across GP practices and [tested how the result changed](https://junaydelahi.dev/projects/nhs-antibiotic-prescribing.html#results) when I changed the definition of a persistent outlier.
 
-I'm looking for an early-career role in data engineering, data science or applied AI, particularly in healthcare.
+My machine learning projects look at which cases a model gets wrong, from chest X-rays flagged as pneumonia to healthy participants misclassified in my Parkinson's study.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-junaydelahi.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://junaydelahi.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junayd-elahi/)
