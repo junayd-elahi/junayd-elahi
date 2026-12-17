@@ -1,10 +1,12 @@
 # Junayd Elahi
 
-I'm a data analyst at Coldwell Banker in London. I started in data entry and wrote Python scripts to automate the work I kept repeating. I now manage the team's data workflows and led our early-access move from Gnomen to Voza, preparing around 4,000 records for import.
+## Data engineering, data science and AI in healthcare
 
-I'm looking for an early-career data engineering role, particularly in healthcare. In my own projects I use Python and SQL to analyse NHS prescribing data and build pipelines with synthetic patient records. I also work on machine learning, including my final-year project on Parkinson's and typing patterns.
+I'm based in London, UK. I graduated from the University of Greenwich in 2026 with a 2:1 in Computer Science (Artificial Intelligence). I build data pipelines in Python and SQL and test machine learning models on healthcare datasets.
 
-I graduated from the University of Greenwich in 2026 with a 2:1 in Computer Science (Artificial Intelligence).
+I used NHS open data to find GP practices with consistently high antibiotic prescribing rates. In a separate project, I tracked down a SQL join that added 7,328 rows to a table of synthetic medication records. My dissertation looked at whether typing patterns could distinguish people with Parkinson's from controls.
+
+I'm looking for an early-career role in data engineering, data science or applied AI, particularly in healthcare.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-junaydelahi.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://junaydelahi.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junayd-elahi/)
@@ -30,7 +32,9 @@ A service for room sensors that ingests events, tracks device health and occupan
 **[Cell Coverage Estimation](https://github.com/junayd-elahi/Cell-Coverage)** · Python, image analysis\
 Estimates how much of a fluorescence microscopy image is covered by cells using Otsu thresholding, checked against expert reference masks (19.7 pp mean error).
 
-More write-ups are on [junaydelahi.dev](https://junaydelahi.dev).
+## Experience
+
+At Coldwell Banker I started by automating repetitive data entry with Python. I now manage the team's data workflows and led our migration from Gnomen to Voza, preparing around 4,000 records for import. [Employment history](https://junaydelahi.dev/#experience)
 
 ## Toolkit
 
