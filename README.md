@@ -1,12 +1,10 @@
 # Junayd Elahi
 
-## Healthcare Data Science
+## Data Engineer
 
-I'm based in London, UK. I graduated from the University of Greenwich in 2026 with a 2:1 in Computer Science (Artificial Intelligence).
+I build data pipelines in Python and SQL. At Coldwell Banker in London, I automated recurring data entry and led a migration of around 4,000 records from Gnomen to Voza. [Employment history](https://junaydelahi.dev/#experience)
 
-I use Python and SQL to investigate questions in healthcare. For my NHS prescribing project I built a pipeline to join two years of monthly data, compared prescribing rates per 1,000 patients across GP practices and [tested how the result changed](https://junaydelahi.dev/projects/nhs-antibiotic-prescribing.html#results) when I changed the definition of a persistent outlier.
-
-My machine learning projects look at which cases a model gets wrong, from chest X-rays flagged as pneumonia to healthy participants misclassified in my Parkinson's study.
+My projects cover healthcare data engineering and applied data science. I’m interested in what changes an analysis, from a join that duplicates medication records to a prescribing threshold that changes which GP practices stand out.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-junaydelahi.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://junaydelahi.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junayd-elahi/)
@@ -14,30 +12,30 @@ My machine learning projects look at which cases a model gets wrong, from chest 
 
 ## Selected projects
 
-**[NHS Antibiotic Prescribing Outliers](https://github.com/junayd-elahi/nhs-antibiotic-prescribing)** · Python, DuckDB, SQL\
-I compared prescribing rates across GP practices in England. [Sutterton Surgery](https://junaydelahi.dev/projects/nhs-antibiotic-prescribing.html#sutterton) was one of 40 practices above 1.5 times the national practice average in every month from September 2024 to August 2026.
-
 **[Healthcare ELT Pipeline](https://github.com/junayd-elahi/Healthcare-ELT)** · dbt, Snowflake, Airflow, Docker\
-I loaded synthetic patient records into Snowflake and [fixed a join that added 7,328 extra rows](https://junaydelahi.dev/projects/healthcare-elt.html#bug). Airflow schedules the pipeline in Docker and dbt runs 39 data quality tests.
+I loaded synthetic patient records into Snowflake and [fixed a join that added 7,328 extra medication rows](https://junaydelahi.dev/projects/healthcare-elt.html#bug). I configured Airflow to schedule the pipeline and added a uniqueness check as part of a suite of 39 dbt tests.
+
+**[NHS Antibiotic Prescribing Outliers](https://github.com/junayd-elahi/nhs-antibiotic-prescribing)** · Python, DuckDB, SQL\
+I joined two years of NHS data to monthly patient counts. Of 64 practices above 1.5 times the average practice rate every month in year one, [40 met the same rule in year two](https://junaydelahi.dev/projects/nhs-antibiotic-prescribing.html#persistence).
+
+**[Sensor Streaming Backend](https://github.com/junayd-elahi/teton-streaming)** · Go, PostgreSQL, Docker\
+I built a service for room sensors with a resumable alarm feed. In [one five-minute load test](https://junaydelahi.dev/projects/teton-streaming.html), it stored 4.2 million events and delivered all 55,361 fall alarms once each, including through a server restart.
 
 **[Keystroke Dynamics for Parkinson's](https://github.com/junayd-elahi/parkinsons-typing-biomarker)** · scikit-learn, XGBoost (final-year project)\
 I tested Random Forest and XGBoost on Tappy keystrokes from 131 people. With [nested cross-validation by participant](https://junaydelahi.dev/projects/parkinsons-keystroke.html#evaluation), neither model beat the majority baseline on accuracy or F1.
 
 **[Pneumonia Detection from Chest X-Rays](https://github.com/junayd-elahi/pneumonia-detection-cnn)** · PyTorch\
-A CNN that classifies chest X-rays as normal or pneumonia, benchmarked against logistic regression. 0.98 recall on the test set, with the false-positive tradeoff and overfitting analysed.
-
-**[Sensor Streaming Backend](https://github.com/junayd-elahi/teton-streaming)** · Go, PostgreSQL, Docker\
-A service for room sensors that ingests events, tracks device health and occupancy, and publishes fall alarms that consumers can resume after a disconnect.
+I compared a convolutional neural network with logistic regression. On the test set, the network flagged 382 of 390 pneumonia cases and [156 of 234 normal X-rays](https://junaydelahi.dev/projects/pneumonia-cnn.html).
 
 **[Cell Coverage Estimation](https://github.com/junayd-elahi/Cell-Coverage)** · Python, image analysis\
-Estimates how much of a fluorescence microscopy image is covered by cells using Otsu thresholding, checked against expert reference masks (19.7 pp mean error).
-
-## Experience
-
-At Coldwell Banker I started by automating repetitive data entry with Python. I now manage the team's data workflows and led our migration from Gnomen to Voza, preparing around 4,000 records for import. [Employment history](https://junaydelahi.dev/#experience)
+I used Otsu thresholding to estimate cell coverage in 12 microscopy images. The mean absolute error against reference masks was 19.7 percentage points.
 
 ## Toolkit
 
-**Data engineering:** dbt · Snowflake · DuckDB · Airflow · Docker · Kubernetes · GitHub Actions · AWS · Cloudflare Workers\
-**Languages and analysis:** Python · SQL · Go · R · Pandas · NumPy · PostgreSQL · Power BI\
-**Machine learning:** scikit-learn · XGBoost · PyTorch · TensorFlow · computer vision
+- **Data engineering** · dbt, Snowflake, DuckDB, Airflow, PostgreSQL, Docker, GitHub Actions
+- **Programming and analysis** · Python, SQL, Go, R, pandas, NumPy
+- **Machine learning** · scikit-learn, XGBoost, PyTorch
+
+## Education
+
+BSc Computer Science (Artificial Intelligence), University of Greenwich, 2026 (2:1).
