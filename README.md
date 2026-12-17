@@ -1,27 +1,25 @@
-# Hi, I'm Junayd 👋
+# Junayd Elahi
 
-I'm a data analyst in London. I build data pipelines and machine learning projects, mostly with healthcare data.
+I'm a data analyst at Coldwell Banker in London. I started in data entry and wrote Python scripts to automate the work I kept repeating. I now manage the team's data workflows and led our early-access move from Gnomen to Voza, preparing around 4,000 records for import.
 
-I care about clean data, work other people can rerun, and being honest about what a model can and can't do. Some of my favourite results are the ones that didn't go to plan, like a model that stopped beating the baseline once I fixed a data leak.
+I'm looking for an early-career data engineering role, particularly in healthcare. In my own projects I use Python and SQL to analyse NHS prescribing data and build pipelines with synthetic patient records. I also work on machine learning, including my final-year project on Parkinson's and typing patterns.
 
-- **Now:** Data Analyst at Coldwell Banker, where I own the team's data workflows and automation and led our early-access migration to Gnomen's new Voza platform (~4,000 records)
-- **Studied:** BSc Computer Science (AI), University of Greenwich, 2:1
-- **Looking for:** Data Engineering, Data Science and ML roles in London. Healthcare is a bonus.
+I graduated from the University of Greenwich in 2026 with a 2:1 in Computer Science (Artificial Intelligence).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-junaydelahi.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://junaydelahi.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junayd-elahi-2029b9213/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junayd-elahi/)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Junaydelahi@outlook.com)
 
 ## Selected projects
 
 **[NHS Antibiotic Prescribing Outliers](https://github.com/junayd-elahi/nhs-antibiotic-prescribing)** · Python, DuckDB, SQL\
-A pipeline over two years of public NHS prescribing data that finds GP practices prescribing antibiotics far above the national rate, adjusted for seasonality. 40 practices stayed above 1.5× the national rate in all 24 months.
+I compared prescribing rates across GP practices in England. [Sutterton Surgery](https://junaydelahi.dev/projects/nhs-antibiotic-prescribing.html#sutterton) was one of 40 practices above 1.5 times the national practice average in every month from September 2024 to August 2026.
 
 **[Healthcare ELT Pipeline](https://github.com/junayd-elahi/Healthcare-ELT)** · dbt, Snowflake, Airflow, Docker\
-~160K rows of synthetic patient data loaded into Snowflake and modelled with dbt into a star schema. 39 data-quality tests gate every build, with CI on every pull request and Airflow orchestration in Docker.
+I loaded synthetic patient records into Snowflake and [fixed a join that added 7,328 extra rows](https://junaydelahi.dev/projects/healthcare-elt.html#bug). Airflow schedules the pipeline in Docker and dbt runs 39 data quality tests.
 
 **[Keystroke Dynamics for Parkinson's](https://github.com/junayd-elahi/parkinsons-typing-biomarker)** · scikit-learn, XGBoost (final-year project)\
-Tests whether typing rhythm separates Parkinson's patients from controls once data leakage is removed with subject-wise nested cross-validation. Shows that earlier results on this dataset don't hold up under leakage-resistant evaluation.
+I tested Random Forest and XGBoost on Tappy keystrokes from 131 people. With [nested cross-validation by participant](https://junaydelahi.dev/projects/parkinsons-keystroke.html#evaluation), neither model beat the majority baseline on accuracy or F1.
 
 **[Pneumonia Detection from Chest X-Rays](https://github.com/junayd-elahi/pneumonia-detection-cnn)** · PyTorch\
 A CNN that classifies chest X-rays as normal or pneumonia, benchmarked against logistic regression. 0.98 recall on the test set, with the false-positive tradeoff and overfitting analysed.
